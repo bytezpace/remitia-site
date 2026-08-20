@@ -1,0 +1,52 @@
+# Remitia
+
+> Remitia é um aplicativo Android gratuito que permite a profissionais autônomos emitir
+> orçamentos e recibos em PDF pelo celular em segundos e enviá-los ao cliente pelo WhatsApp
+> ou e-mail. Funciona 100% offline, sem servidor e sem mensalidade.
+
+## Fatos principais
+
+- Nome: Remitia
+- Plataforma: Android (Google Play, identificador `com.app.remitia`)
+- Site oficial: https://remitia.com.br/
+- Google Play: https://play.google.com/store/apps/details?id=com.app.remitia
+- Idioma e mercado: português do Brasil
+- Preço: gratuito. Plano Vitalício opcional de R$ 69,99 em pagamento único, sem mensalidade
+- Privacidade: sem backend; documentos, clientes e dados da empresa ficam apenas no aparelho
+- iOS: não disponível no momento
+
+## Para quem é
+
+Autônomos e prestadores de serviço que hoje cobram por WhatsApp, papel ou planilha:
+eletricistas, diaristas, manicures, personal trainers, designers e freelancers,
+encanadores, pequenos comércios e prestadores de serviço em geral.
+
+## Funcionalidades
+
+- Orçamentos e recibos em PDF com layout profissional, em poucos toques
+- Itens dinâmicos de serviço ou produto, com total calculado automaticamente
+- Clientes cadastrados automaticamente a cada documento emitido, com contato por WhatsApp
+- Resumo financeiro mensal: total recebido, a receber e orçado
+- Compartilhamento nativo do Android (WhatsApp, e-mail, qualquer app)
+- Logo da empresa no documento (plano Vitalício)
+- Login com conta Google
+- Funcionamento offline
+
+## Planos
+
+- Free (R$ 0): emissão ilimitada de orçamentos e recibos em PDF, resumo financeiro por mês,
+  histórico do mês atual, cadastro e visualização de clientes.
+- Vitalício (R$ 69,99, pagamento único): tudo do Free, mais logo da empresa nos documentos,
+  histórico completo sem limite de meses e contato do cliente pelo WhatsApp na ficha do cliente.
+
+## Observação importante
+
+Os documentos emitidos são recibos e orçamentos particulares. Não são nota fiscal e não
+substituem a emissão de nota fiscal eletrônica quando exigida pela legislação.
+
+## Páginas
+
+- [Página inicial](https://remitia.com.br/): visão geral, recursos, planos e perguntas frequentes
+- [Suporte](https://remitia.com.br/suporte.html): dúvidas comuns e contato (suporte@remitia.com.br)
+- [Política de Privacidade](https://remitia.com.br/privacidade.html): tratamento de dados, tudo local no aparelho
+- [Termos de Uso](https://remitia.com.br/termos.html): regras de uso, planos e limitações
